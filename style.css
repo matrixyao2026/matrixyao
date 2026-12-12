@@ -48,6 +48,40 @@ a:hover {
   padding: 0 20px;
 }
 
+.container-wide {
+  max-width: 1080px;
+}
+
+.shot-scroller {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 8px;
+}
+
+.shot {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  margin: 0;
+}
+
+.shot img {
+  display: block;
+  height: 480px;
+  width: auto;
+  border-radius: 16px;
+  border: 1px solid var(--gold-border);
+  background-color: var(--bg-card);
+}
+
+.shot figcaption {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
 /* 頂部導覽列 */
 .site-header {
   border-bottom: 1px solid var(--border-subtle);
@@ -285,5 +319,8 @@ a:hover {
   }
   .section {
     padding: 36px 0;
+  }
+  .shot img {
+    height: 420px;
   }
 }
