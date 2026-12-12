@@ -11,6 +11,7 @@ An ad-free, no-account, 100% on-device Android app integrating *I Ching* (Book o
 - **官方網站（繁體中文）**：https://matrixyao2026.github.io/matrixyao/
 - **Official Website (English)**：https://matrixyao2026.github.io/matrixyao/en/
 - **2027 丁未年九宮紫白飛星與值年卦參考**：https://matrixyao2026.github.io/matrixyao/2027-flying-stars.html
+- **2027 Annual Flying Stars (English)**：https://matrixyao2026.github.io/matrixyao/en/2027-flying-stars.html
 - **隱私權政策 / Privacy Policy**：https://matrixyao2026.github.io/matrixyao/privacy.html
 - **Google Play**：https://play.google.com/store/apps/details?id=com.matrixyao.app
 

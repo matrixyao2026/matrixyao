@@ -4,28 +4,39 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://YOUR_USERNAME.github.io/matrixyao/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR_USERNAME.github.io/matrixyao/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR_USERNAME.github.io/matrixyao/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR_USERNAME.github.io/matrixyao/" />
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://matrixyao2026.github.io/matrixyao/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matrixyao2026.github.io/matrixyao/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixyao2026.github.io/matrixyao/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixyao2026.github.io/matrixyao/" />
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
-    <loc>https://YOUR_USERNAME.github.io/matrixyao/en/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://YOUR_USERNAME.github.io/matrixyao/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://YOUR_USERNAME.github.io/matrixyao/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://YOUR_USERNAME.github.io/matrixyao/" />
-    <lastmod>2026-12-11</lastmod>
+    <loc>https://matrixyao2026.github.io/matrixyao/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matrixyao2026.github.io/matrixyao/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixyao2026.github.io/matrixyao/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixyao2026.github.io/matrixyao/" />
+    <lastmod>2026-12-12</lastmod>
   </url>
 
   <url>
-    <loc>https://YOUR_USERNAME.github.io/matrixyao/privacy.html</loc>
+    <loc>https://matrixyao2026.github.io/matrixyao/privacy.html</loc>
     <lastmod>2026-12-11</lastmod>
   </url>
 
   <url>
     <loc>https://matrixyao2026.github.io/matrixyao/2027-flying-stars.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matrixyao2026.github.io/matrixyao/2027-flying-stars.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixyao2026.github.io/matrixyao/en/2027-flying-stars.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixyao2026.github.io/matrixyao/2027-flying-stars.html" />
+    <lastmod>2026-12-12</lastmod>
+  </url>
+
+  <url>
+    <loc>https://matrixyao2026.github.io/matrixyao/en/2027-flying-stars.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://matrixyao2026.github.io/matrixyao/2027-flying-stars.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://matrixyao2026.github.io/matrixyao/en/2027-flying-stars.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://matrixyao2026.github.io/matrixyao/2027-flying-stars.html" />
     <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>
