@@ -324,3 +324,80 @@ a:hover {
     height: 420px;
   }
 }
+
+/* ===== 手機版面與斷行微調 ===== */
+
+/* 全站禁止導覽連結與語系切換鈕在字詞中間折行 */
+.brand-mark,
+.nav-links a,
+.lang-switch,
+.lang-switch a,
+.lang-switch span {
+  white-space: nowrap;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* 視覺平衡換行（避免標題與短句尾端掉出單一孤字） */
+.hero-eyebrow,
+.hero h1 {
+  text-wrap: balance;
+}
+
+.hero-subtitle {
+  text-wrap: pretty;
+}
+
+@media (max-width: 640px) {
+  /* 1. 頁首改為乾淨兩行：上排品牌名稱，下排導覽連結＋語系切換 */
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 10px 12px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .nav-links {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 0.88rem;
+  }
+
+  /* 語系切換鈕固定靠右對齊，且維持緊湊單行 */
+  .nav-links .lang-switch {
+    margin-left: auto;
+  }
+
+  /* 2. 微調主視覺小標字距，避免在窄螢幕硬切詞組 */
+  .hero-eyebrow {
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    line-height: 1.6;
+  }
+
+  /* 3. 主視覺雙按鈕在手機端改為等寬置中，視覺更穩重 */
+  .cta-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .cta-group .btn-primary,
+  .cta-group .btn-secondary {
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+    box-sizing: border-box;
+  }
+}
