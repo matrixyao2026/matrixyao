@@ -419,3 +419,261 @@ a:hover {
     box-sizing: border-box;
   }
 }
+
+/* 2027 飛星頁 */
+.article-head h1 {
+  font-size: clamp(1.7rem, 4vw, 2.15rem);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1.35;
+  margin-bottom: 12px;
+}
+
+.article-lead {
+  max-width: 680px;
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+}
+
+.page-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 18px;
+  font-size: 0.9rem;
+}
+
+.page-jump a {
+  white-space: nowrap;
+}
+
+#quick,
+#sectors,
+#theory,
+#faq,
+.sector {
+  scroll-margin-top: 18px;
+}
+
+.group-kicker {
+  margin: 22px 0 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.quick-card {
+  display: block;
+  background-color: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  color: inherit;
+}
+
+.quick-card:hover {
+  text-decoration: none;
+  border-color: var(--gold-solid);
+}
+
+.quick-card strong {
+  display: block;
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.quick-card span {
+  display: block;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.article-meta {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.grid-caption {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.luoshu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+a.palace {
+  background-color: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  padding: 16px 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 124px;
+  color: inherit;
+}
+
+a.palace:hover {
+  text-decoration: none;
+  border-color: var(--gold-solid);
+}
+
+.palace-center {
+  border-color: var(--gold-solid);
+  background-color: rgba(230, 211, 163, 0.08);
+}
+
+.palace-dir {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+
+.palace-star {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--gold-solid);
+  margin-bottom: 4px;
+}
+
+.palace-tag {
+  font-size: 0.82rem;
+  color: var(--text-primary);
+}
+
+.sector {
+  background-color: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  padding: 16px 18px 4px;
+  margin-bottom: 12px;
+}
+
+.sector h3 {
+  color: var(--text-primary);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.sector dt {
+  color: var(--gold-solid);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.sector dd {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  margin: 2px 0 12px;
+}
+
+.fold {
+  background-color: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+}
+
+.fold summary {
+  cursor: pointer;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.fold .prose {
+  margin-top: 12px;
+}
+
+.prose p {
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+  font-size: 0.96rem;
+}
+
+.quote-card {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid var(--gold-solid);
+  padding: 14px 16px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 16px;
+}
+
+.quote-card p {
+  color: var(--text-primary);
+  font-size: 0.96rem;
+  margin-bottom: 6px;
+}
+
+.quote-card p:last-child {
+  margin-bottom: 0;
+}
+
+.cta-box {
+  background-color: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  border-radius: 10px;
+  padding: 26px 22px;
+  text-align: center;
+}
+
+.cta-box h3 {
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+.cta-box p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  max-width: 580px;
+  margin: 0 auto 20px;
+}
+
+.faq-item {
+  margin-bottom: 18px;
+}
+
+.faq-item h3 {
+  color: var(--text-primary);
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.faq-item p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  .luoshu-grid {
+    gap: 8px;
+  }
+  a.palace {
+    padding: 12px 6px;
+    min-height: 108px;
+  }
+  .palace-star {
+    font-size: 0.92rem;
+  }
+  .palace-tag {
+    font-size: 0.74rem;
+  }
+}
