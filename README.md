@@ -19,12 +19,12 @@ An ad-free, no-account, 100% on-device Android app integrating *I Ching* (Book o
 
 ## 核心特色 / Key Features
 
-- **《易經》占卜與筆記（I Ching Divination & Notes）**：遵循傳統起卦邏輯，完整呈現本卦、變卦與爻辭脈絡，搭配本機個人筆記紀錄（最多保留 50 筆）。
-- **擇日農民曆／黃曆（Daily Chinese Almanac / Tong Shu）**：每日農曆干支、值神、宜忌、沖煞與節氣一目了然。
-- **紫白飛星九宮佈局（Purple White Flying Stars）**：提供流年與流月九宮飛星推算與日常空間參考。
-- **本機離線 AI 進階詮釋（On-Device Local AI）**：模型採使用者主動按需下載，完成後完全於手機端離線推論，不將提問上傳至雲端，並可隨時於「關於」頁刪除模型釋放空間。
-- **Android 桌面小工具（Home Screen Widgets）**：無須開啟應用程式即可在主畫面快速瀏覽當日傳統曆法資訊。
-- **純淨與隱私（Privacy-First）**：免註冊、無廣告、無第三方追蹤 SDK，本命資料、占卜紀錄與筆記均僅存於裝置本機。
+- **《易經》占卜與六十四卦辭典（I Ching Divination & 64-Hexagram Dictionary）**：支援觸控與手動起卦、精簡／完整變卦切換、六十四卦全書速查（上下卦與錯綜互卦），並搭配本機個人筆記與感應錄覆盤（最多保留 100 筆）。
+- **擇日農民曆／通勝與多人避沖（Chinese Almanac & Multi-Person Finder）**：每日農曆干支、值神宜忌、沖煞、二十八宿、胎神與傳統節日一目了然，支援未來 30／90／180 日吉日查詢與親友名單（最多 5 人）聯合避沖。
+- **紫白飛星與二十四山羅盤（Purple White Flying Stars & 24-Mountain Compass）**：支援下元九運流年流月九宮推算、全寬多軸融合二十四山羅盤與空間標籤。
+- **本機離線 AI 進階詮釋（On-Device Local AI）**：模型採使用者主動按需下載，完成後完全於手機端離線推論，不將提問上傳至雲端，並可隨時於「設定」頁刪除模型釋放空間。
+- **三款 Android 桌面小工具（Home Screen Widgets）**：提供 2×2、2×4 與 4×3 玄黑淡金通勝小工具，整合日柱、沖煞星宿、即時時鐘、六大吉時、精選宜忌與每日胎神。
+- **純淨與進階隱私防護（Privacy-First）**：免註冊、無廣告、無第三方追蹤 SDK；內建生物辨識／裝置密碼應用鎖、選配防截圖錄影、明文與 AES-256 加密本機備份，以及雙重確認一鍵清除所有個人資料。
 
 ---
 
